@@ -26,7 +26,7 @@ Build 1.
 
 ## About
 
-By Robert Gremillion. Hand-written in 2022 and continued with AI assistance (Claude, by Anthropic) from November 2026.
+By Robert Gremillion. Hand-written from 2019 and continued with AI assistance (Claude, by Anthropic) from November 2026.
 
 The source code and the full game are not part of this repository.
 
