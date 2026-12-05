@@ -29,3 +29,7 @@ Build 1.
 By Robert Gremillion. Hand-written in 2022 and continued with AI assistance (Claude, by Anthropic) from November 2026.
 
 The source code and the full game are not part of this repository.
+
+## License
+
+Free to play, share and hack, not to sell: [CC BY-NC-SA 4.0](LICENSE.md). For cartridges or any other commercial use, contact Robert Gremillion first.
