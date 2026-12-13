@@ -22,7 +22,7 @@ Open the ROM in [Stella](https://stella-emu.github.io/), or copy it to a flash c
 
 ## Version
 
-Build 1.
+Build 5, 2026-12-12. Since build 1: a rare picture glitch when a bomb lands is fixed, the demo always ends properly at its last gate, a bomb's hole can no longer widen an older one, pause is removed, and a cart that rolls off an edge without jumping no longer catches the far side of a gap.
 
 ## About
 
